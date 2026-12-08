@@ -1,0 +1,20 @@
+{
+  "name": "python_mecab_ko",
+  "package": "python-mecab-ko",
+  "version": "1.0.0",
+  "title": "مكتبة python_mecab_ko — مكتبة mecab للغة APL للغة APL",
+  "description": "مكتبة mecab للغة APL. كلمات عربية للغة APL تلف حزمة mecab.",
+  "entry": "python_mecab_ko_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-mecab-ko"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_mecab_ko"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_mecab_ko"
+}
